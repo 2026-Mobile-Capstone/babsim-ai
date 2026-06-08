@@ -1,0 +1,18 @@
+# 핵심 (대부분 환경에 이미 설치됨)
+torch>=2.2
+torchvision
+transformers>=4.40
+sentence-transformers>=3.0
+datasets>=2.18
+scikit-learn
+numpy
+pandas
+pillow
+requests
+
+# 추가 설치 필요
+scipy            # 헝가리안 최적할당 (linear_sum_assignment)
+timm             # CNN 백본 (efficientnet/resnet)
+huggingface_hub  # 데이터셋/모델 다운로드
+matplotlib       # 검증 그림
+tqdm             # 진행률
